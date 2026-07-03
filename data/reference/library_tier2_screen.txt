@@ -1,0 +1,48 @@
+GS clusters: ['OH_vicinal', 'siloxane_bridge']
+NGS clusters: ['NH2', 'bridge_NH']
+
+=== VERDICTS (ranked) [barrier_mode=reaction_path, refined=9] ===
+BDEAS   selective=True  reacts_NGS=True  inert_GS=True  margin=+5.00
+        GS  OH_vicinal      dEr=None   Ea=None    -    [failed]
+        GS  siloxane_bridge dEr=-0.82  Ea=0.00  REACT  [bond_scan]
+        NGS NH2             dEr=-1.42  Ea=0.00  REACT  [drc_scan]
+        NGS bridge_NH       dEr=-4.14  Ea=0.50  REACT  [bond_scan]
+TMDS    selective=True  reacts_NGS=True  inert_GS=True  margin=+5.00
+        GS  OH_vicinal      dEr=None   Ea=None    -    [failed]
+        GS  siloxane_bridge dEr=-0.82  Ea=0.00  REACT  [bond_scan]
+        NGS NH2             dEr=-1.01  Ea=0.00  REACT  [drc_scan]
+        NGS bridge_NH       dEr=-4.14  Ea=0.50  REACT  [bond_scan]
+AZASIL5 selective=True  reacts_NGS=True  inert_GS=True  margin=+5.00
+        GS  OH_vicinal      dEr=None   Ea=None    -    [failed]
+        GS  siloxane_bridge dEr=-0.82  Ea=0.00  REACT  [bond_scan]
+        NGS NH2             dEr=-1.13  Ea=0.00  REACT  [drc_scan]
+        NGS bridge_NH       dEr=-4.14  Ea=0.50  REACT  [bond_scan]
+NMAZASIL selective=True  reacts_NGS=True  inert_GS=True  margin=+4.87
+        GS  OH_vicinal      dEr=None   Ea=None    -    [failed]
+        GS  siloxane_bridge dEr=-0.82  Ea=0.00  REACT  [bond_scan]
+        NGS NH2             dEr=-1.14  Ea=0.13  REACT  [drc_scan]
+        NGS bridge_NH       dEr=-4.14  Ea=0.50  REACT  [bond_scan]
+DIPAS   selective=True  reacts_NGS=True  inert_GS=False margin=+0.30
+        GS  OH_vicinal      dEr=-1.13  Ea=0.30  REACT  [bep_endpoint]
+        GS  siloxane_bridge dEr=-0.82  Ea=0.00  REACT  [bond_scan]
+        NGS NH2             dEr=-3.65  Ea=0.00  REACT  [drc_scan]
+        NGS bridge_NH       dEr=-4.14  Ea=0.50  REACT  [bond_scan]
+HMDS    selective=False reacts_NGS=False inert_GS=True  margin=+0.00
+        GS  OH_vicinal      dEr=None   Ea=None    -    [failed]
+        GS  siloxane_bridge dEr=-0.82  Ea=0.00  REACT  [bond_scan]
+        NGS NH2             dEr=+2.90  Ea=1.91    -    [bep_endpoint]
+        NGS bridge_NH       dEr=-4.14  Ea=0.50  REACT  [bond_scan]
+TDMAS   selective=False reacts_NGS=True  inert_GS=False margin=-0.46
+        GS  OH_vicinal      dEr=-0.79  Ea=0.00  REACT  [drc_scan]
+        GS  siloxane_bridge dEr=-0.82  Ea=0.00  REACT  [bond_scan]
+        NGS NH2             dEr=-1.94  Ea=0.46  REACT  [drc_scan]
+        NGS bridge_NH       dEr=-4.14  Ea=0.50  REACT  [bond_scan]
+DMATMS  selective=False reacts_NGS=True  inert_GS=False margin=-0.95
+        GS  OH_vicinal      dEr=-2.03  Ea=0.00  REACT  [drc_scan]
+        GS  siloxane_bridge dEr=-0.82  Ea=0.00  REACT  [bond_scan]
+        NGS NH2             dEr=-1.47  Ea=0.95  REACT  [drc_scan]
+        NGS bridge_NH       dEr=-4.14  Ea=0.50  REACT  [bond_scan]
+
+=== Kim anchors ===
+  anchor_DMATMS_SiO2_selective: PASS — Kim: DMATMS prefers SiO2 -OH (kinetic margin)
+  delta_Er_sign_vs_priors: FAIL — 1/2 reaction-energy signs match Kim priors

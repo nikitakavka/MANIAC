@@ -1,0 +1,38 @@
+COD 1011172 alpha-quartz SiO2 structure printout
+Source CIF: data/raw/structures/cod_1011172_alpha_quartz.cif
+URL: https://www.crystallography.net/cod/1011172.cif
+
+Unit cell as read by ASE
+Formula: O6Si3
+Atoms: 9
+Cell parameters [a,b,c,alpha,beta,gamma]: 4.913000 4.913000 5.405000 90.000000 90.000000 120.000000
+Volume: 112.984758 A^3
+Density: 2.649123 g/cm^3
+Minimum pair distances (A): Si-Si=3.060899, Si-O=1.606352, O-O=2.604306
+
+Unit-cell atoms
+idx element frac_x frac_y frac_z cart_x cart_y cart_z
+  0 Si   0.465000   0.000000   0.333300     2.284545     0.000000     1.801486
+  1 Si   0.000000   0.465000   0.666633    -1.142272     1.978474     3.603153
+  2 Si   0.535000   0.535000   0.999967     1.314228     2.276309     5.404820
+  3 O    0.415000   0.272000   0.213000     1.370727     1.157301     1.151265
+  4 O    0.728000   0.143000   0.546333     3.225385     0.608434     2.952932
+  5 O    0.857000   0.585000   0.879667     2.773389     2.489048     4.754598
+  6 O    0.272000   0.415000   0.787000     0.316889     1.765735     4.253735
+  7 O    0.585000   0.857000   0.120333     0.768885     3.646349     0.650402
+  8 O    0.143000   0.728000   0.453667    -1.085773     3.097482     2.452068
+
+Kim-style starting supercell generated from this CIF
+Operation: repeat 3x3x2, then isotropically scale to density 2.2 g/cm^3
+Formula: O108Si54
+Atoms: 162
+Cell parameters [a,b,c,alpha,beta,gamma]: 15.680545 15.680545 11.500556 90.000000 90.000000 120.000000
+Volume: 2448.904142 A^3
+Density: 2.200000 g/cm^3
+Minimum pair distances (A): Si-Si=3.256433, Si-O=1.708968, O-O=2.770673
+
+Generated files
+- data/processed/kim_alpha_quartz_seed/cod1011172_alpha_quartz_unit_cell.xyz
+- data/processed/kim_alpha_quartz_seed/cod1011172_alpha_quartz_unit_cell.extxyz
+- data/processed/kim_alpha_quartz_seed/kim_sio2_alpha_quartz_cod1011172_3x3x2_density2p2.xyz
+- data/processed/kim_alpha_quartz_seed/kim_sio2_alpha_quartz_cod1011172_3x3x2_density2p2.extxyz

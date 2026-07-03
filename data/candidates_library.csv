@@ -1,0 +1,26 @@
+id,name,smiles,role,source_note,source_doi,volatility_note
+ETS,ethyltrichlorosilane,CC[Si](Cl)(Cl)Cl,inhibitor,Kim et al. 2026 nitride-preferring chlorosilane probe; PubChem CID 8260,10.1016/j.apsusc.2026.166294,volatile liquid bp 99C
+TCMS,trichloro(methyl)silane,C[Si](Cl)(Cl)Cl,inhibitor,chlorosilane SAM/passivation precursor,,volatile bp 66C
+DDMS,dichlorodimethylsilane,C[Si](C)(Cl)Cl,inhibitor,difunctional chlorosilane; capping/silylation reagent,,volatile bp 70C
+TMCS,chlorotrimethylsilane,C[Si](C)(C)Cl,inhibitor,monofunctional silylation cap; classic OH-passivant,,volatile bp 57C
+ODTS,octadecyltrichlorosilane,CCCCCCCCCCCCCCCCCC[Si](Cl)(Cl)Cl,inhibitor,long-chain chlorosilane SAM (steric blocking),,low volatility waxy
+DMATMS,N-N-dimethylaminotrimethylsilane,CN(C)[Si](C)(C)C,inhibitor,Kim et al. 2026 oxide-preferring aminosilane probe; PubChem CID 74965,10.1016/j.apsusc.2026.166294,volatile bp 86C
+TDMAS,tris(dimethylamino)silane,CN(C)[SiH](N(C)C)N(C)C,precursor,SiN/SiO2 aminosilane precursor; not an inhibitor,,volatile
+BDEAS,bis(diethylamino)silane,CCN(CC)[SiH2]N(CC)CC,precursor,SiO2 ALD precursor (BDEAS/SAM24); bridge-inert reference,,volatile
+DIPAS,diisopropylaminosilane,CC(C)N([SiH3])C(C)C,precursor,SiOx aminosilane precursor; process chemistry to verify,10.1002/adfm.202102556,volatile
+DEAS,diethylaminosilane,CCN(CC)[SiH3],precursor,mono-aminosilane SiOx precursor,,volatile
+HMDS,hexamethyldisilazane,C[Si](C)(C)N[Si](C)(C)C,inhibitor,classic silazane surface passivant (OH silylation),,volatile bp 125C
+TMDS,1-1-3-3-tetramethyldisilazane,C[SiH](C)N[SiH](C)C,inhibitor,difunctional silazane; Si-H bearing,,volatile
+AZASIL5,2-2-dimethyl-1-aza-2-silacyclopentane,C1CC[Si](C)(C)N1,inhibitor,cyclic azasilane self-priming SAM (Gelest class); ring-opening on OH,,volatile
+NMAZASIL,N-methyl-2-2-dimethyl-1-aza-2-silacyclopentane,CN1CCC[Si]1(C)C,inhibitor,N-substituted cyclic azasilane; SiN passivation candidate,,volatile
+BENZALD,benzaldehyde,O=Cc1ccccc1,inhibitor,aromatic aldehyde; vapor SiN passivation route,10.1016/j.matlet.2024.100000,volatile bp 179C
+BUTANAL,butyraldehyde,CCCC=O,inhibitor,linear aldehyde SiN-amine condensation candidate,,volatile bp 75C
+FURFURAL,furfural,O=Cc1ccco1,inhibitor,heteroaromatic aldehyde; amine-reactive,,volatile
+GLYOXAL,glyoxal,O=CC=O,inhibitor,dialdehyde bidentate amine crosslinker,,volatile
+ACAC,acetylacetone,CC(=O)CC(=O)C,inhibitor,beta-dicarbonyl oxide-inhibitor class; PubChem CID 31261,,volatile bp 140C
+HFACAC,hexafluoroacetylacetone,O=C(CC(=O)C(F)(F)F)C(F)(F)F,inhibitor,fluorinated beta-dicarbonyl (Hhfac); stronger chelator,,volatile
+ETAcAc,ethyl-acetoacetate,CCOC(=O)CC(=O)C,inhibitor,beta-ketoester chelating inhibitor,,volatile
+DIMEDONE,dimedone,O=C1CC(C)(C)CC(=O)C1,inhibitor,cyclic beta-dicarbonyl chelator,,solid low volatility
+TMSILANE,trimethylsilane,C[SiH](C)C,inhibitor,alkylsilane Si-H probe (weak blocker baseline),,gas
+TESILANE,triethylsilane,CC[SiH](CC)CC,inhibitor,alkylsilane Si-H reductant/probe,,volatile
+TMS4,tetramethylsilane,C[Si](C)(C)C,inhibitor,fully alkylated silane; inert steric baseline,,volatile bp 27C

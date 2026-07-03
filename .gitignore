@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.DS_Store
+
+# Virtual environments
+.venv
+
+# Knowledge-base local caches
+kb/.cache/
+kb/.ledger.json
+
+# Regenerable literature-search dumps (raw API payloads, ranked/novel intermediates)
+kb/search_sessions/*.raw.json
+kb/search_sessions/*.ranked.json
+kb/search_sessions/*.novel.json
+
+# ASDKit local runtime ledger, structures, reports, and local model files.
+# Keep only the UMA checkpoint placeholder directory tracked.
+state/*
+!state/models/
+state/models/*
+!state/models/uma/
+state/models/uma/*
+!state/models/uma/.gitkeep

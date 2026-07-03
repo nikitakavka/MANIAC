@@ -1,0 +1,77 @@
+{
+  "retrieval": {
+    "database": "Crystallography Open Database",
+    "cod_id": "1011172",
+    "cif_url": "https://www.crystallography.net/cod/1011172.cif",
+    "search_endpoint": "https://www.crystallography.net/cod/result?text=quartz&el1=Si&el2=O&nel=2&format=json",
+    "access_date": "2026-07-02",
+    "selection_reason": "alpha-quartz/low-quartz SiO2 entry with P31 2 1, a=4.913 A, c=5.405 A; 3x3x2 gives Si54O108 matching Kim et al. starting cell before density scaling."
+  },
+  "unit_cell": {
+    "natoms": 9,
+    "composition": {
+      "Si": 3,
+      "O": 6
+    },
+    "cellpar": [
+      4.913,
+      4.913,
+      5.405,
+      90.0,
+      90.0,
+      119.99999999999999
+    ],
+    "density_g_cm3": 2.649122877613034,
+    "pair_min_A": {
+      "Si-Si": 3.060898657886729,
+      "Si-O": 1.6063521157115668,
+      "O-O": 2.6043064040820925
+    }
+  },
+  "kim_starting_supercell_unscaled": {
+    "repeat": [
+      3,
+      3,
+      2
+    ],
+    "natoms": 162,
+    "composition": {
+      "Si": 54,
+      "O": 108
+    },
+    "density_g_cm3": 2.6491228776130282,
+    "pair_min_A": {
+      "Si-Si": 3.0608986578867268,
+      "Si-O": 1.6063521157115648,
+      "O-O": 2.604306404082091
+    }
+  },
+  "kim_starting_supercell_scaled": {
+    "target_density_g_cm3": 2.2,
+    "scale_factor": 1.0638812154666157,
+    "natoms": 162,
+    "composition": {
+      "Si": 54,
+      "O": 108
+    },
+    "density_g_cm3": 2.1999999999999975,
+    "cellpar": [
+      15.68054523476245,
+      15.68054523476245,
+      11.500555939194117,
+      90.0,
+      90.0,
+      119.99999999999999
+    ],
+    "pair_min_A": {
+      "Si-Si": 3.2564325845726643,
+      "Si-O": 1.708967841330591,
+      "O-O": 2.7706726626223457
+    },
+    "files": {
+      "extxyz": "data/processed/kim_alpha_quartz_seed/kim_sio2_alpha_quartz_cod1011172_3x3x2_density2p2.extxyz",
+      "plain_xyz": "data/processed/kim_alpha_quartz_seed/kim_sio2_alpha_quartz_cod1011172_3x3x2_density2p2.xyz",
+      "source_cif_copy": "data/processed/kim_alpha_quartz_seed/cod_1011172_alpha_quartz.cif"
+    }
+  }
+}
